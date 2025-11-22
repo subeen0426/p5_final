@@ -1,0 +1,117 @@
+!DOCTYPE html
+html lang=ko
+head
+  meta charset=UTF-8 
+  titlep5.js 과제 1–4 모음title
+  style
+    body{
+      margin0;
+      font-familysystem-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+      background#111;
+      color#f5f5f5;
+      displayflex;
+      justify-contentcenter;
+      align-itemsflex-start;
+      min-height100vh;
+      padding24px;
+      box-sizingborder-box;
+    }
+    .wrap{
+      max-width1100px;
+      width100%;
+    }
+    h1{
+      margin0 0 8px;
+      font-size24px;
+    }
+    p{
+      margin0 0 16px;
+      color#ccc;
+    }
+    .grid{
+      displaygrid;
+      grid-template-columnsrepeat(2, minmax(0,1fr));
+      gap20px;
+    }
+    .card{
+      background#1b1b1f;
+      border-radius14px;
+      padding14px;
+      box-shadow0 6px 14px rgba(0,0,0,0.35);
+    }
+    .card h2{
+      margin0 0 8px;
+      font-size18px;
+    }
+    iframe{
+      width100%;
+      height260px;
+      border1px solid #333;
+      border-radius10px;
+      background#000;
+    }
+    a.view-link{
+      displayinline-block;
+      margin-top8px;
+      font-size13px;
+      color#8cdcff;
+      text-decorationnone;
+    }
+    a.view-linkhover{
+      text-decorationunderline;
+    }
+    @media (max-width700px){
+      .grid{
+        grid-template-columns1fr;
+      }
+      iframe{
+        height220px;
+      }
+    }
+  style
+head
+body
+  div class=wrap
+    h1p5.js 과제 1–4 모음h1
+    p왼쪽 위부터 b1, 4  2, 3b 과제입니다.p
+
+    div class=grid
+      !-- 과제 1 --
+      div class=card
+        h2과제 1 – 우주 추상화h2
+        iframe src=p5-final(p1)index.htmliframe
+        a class=view-link href=p5-final(p1)index.html target=_blank
+          전체 화면 보기
+        a
+      div
+
+      !-- 과제 4 --
+      div class=card
+        h2과제 4 – 우주 애니메이션h2
+        iframe src=p5-final(p4)index.htmliframe
+        a class=view-link href=p5-final(p4)index.html target=_blank
+          전체 화면 보기
+        a
+      div
+
+      !-- 과제 2 --
+      div class=card
+        h2과제 2 – 캐리커쳐h2
+        iframe src=p5-final(p2)index.htmliframe
+        a class=view-link href=p5-final(p2)index.html target=_blank
+          전체 화면 보기
+        a
+      div
+
+      !-- 과제 3 --
+      div class=card
+        h2과제 3 – 인터랙티브 캐리커쳐h2
+        iframe src=p5-final(p3)index.htmliframe
+        a class=view-link href=p5-final(p3)index.html target=_blank
+          전체 화면 보기
+        a
+      div
+    div
+  div
+body
+html
